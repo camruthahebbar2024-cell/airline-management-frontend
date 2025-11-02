@@ -1,0 +1,85 @@
+.book-ticket-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px 25px;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  color: #bb86fc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.book-ticket-container h2,
+.book-ticket-container h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #bb86fc;
+  text-align: center;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #bb86fc;
+}
+
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #2c2c2c;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #6200ee;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #3700b3;
+}
+
+p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #bb86fc;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background-color: #2c2c2c;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #444;
+  text-align: center;
+}
+
+th {
+  background-color: #3700b3;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #1e1e1e;
+}

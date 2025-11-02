@@ -1,0 +1,7 @@
+.admin-buttons {
+  display: flex;
+  flex-direction: row;  /* horizontal */
+  gap: 20px;            /* space between buttons */
+  margin-bottom: 30px;
+  justify-content: center; /* center buttons horizontally */
+}
